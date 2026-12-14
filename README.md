@@ -18,6 +18,3 @@ python ai4i_project.py --test boosting  # 최종 판정: result_test.csv
 AI4I 2020 Predictive Maintenance Dataset, UCI Machine Learning Repository (CC BY 4.0).
 https://archive.ics.uci.edu/dataset/601
 합성 데이터이며, 분할은 층화 60/20/20 (random_state=42).
-
-## AI 사용
-Claude Sonnet 5.5로 코드와 보고서 초안을 작성했다. 기록은 ai_log.md 참고.
