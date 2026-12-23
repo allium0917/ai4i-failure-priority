@@ -1,5 +1,3 @@
-"""AI4I 2020 고장 예측.  실행: python ai4i_project.py        (Train/Valid만)
-                   최종: python ai4i_project.py --test <모델이름>   (딱 한 번)"""
 import sys
 import numpy as np, pandas as pd, matplotlib
 matplotlib.use("Agg")
